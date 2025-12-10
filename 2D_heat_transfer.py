@@ -40,7 +40,7 @@ for itr in range(100): # time looping
   update_T(T,T0)
   T0 = T.copy(); # 更新したTをT0に格納してから，次の時間反復へ 
 # plot 
-plt.contourf(xp, yp, T0, 20, cmap='viridis', vmin=0.0, vmax=1.0);
-#plt.colorbar(vmin=0, vmax=1.0)
+contour = plt.contourf(xp, yp, T0, 20, cmap='viridis', vmin=0.0, vmax=1.0)
+plt.colorbar(contour, label='Temperature')
 plt.axis('square') # axis square
 plt.xlim([0, Lx]); plt.ylim([0, Ly]); plt.show();
